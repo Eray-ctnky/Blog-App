@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\MyBlogV2.props" />
+</Project>
